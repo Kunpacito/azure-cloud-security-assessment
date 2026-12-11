@@ -1,0 +1,16 @@
+# Secrets and keys
+*.pem
+*.key
+
+# Terraform (if added later)
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+
+# Raw scan output (contains subscription/tenant IDs)
+output/
+prowler-output-*
+*.ocsf.json
+*.csv
+*.html
