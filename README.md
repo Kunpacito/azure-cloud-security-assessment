@@ -48,7 +48,7 @@ Most cloud data leaks come from misconfiguration rather than sophisticated attac
 
 | Before | After |
 |---|---|
-| ![Container Blob](https://github.com/Kunpacito/azure-cloud-security-assessment/blob/main/before/before-01-container-blob.png) | ![Container Private](screenshots/after/after-01-container-private.png) |
+| ![Container Blob](/azure-cloud-security-assessment/blob/main/before/before-01-container-blob.png) | ![Container Private](screenshots/after/after-01-container-private.png) |
 | ![Prowler Before](screenshots/before/before-06-prowler-summary.png) | ![Prowler After](screenshots/after/after-06-prowler-summary.png) |
 
 *(Add remaining screenshots in the same format.)*
